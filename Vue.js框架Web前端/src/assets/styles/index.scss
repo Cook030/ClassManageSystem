@@ -1,0 +1,29 @@
+@use 'sass:math';
+@use './variables' as *;
+@use './ai-theme' as *;
+
+// 全局样式
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+#app {
+  height: 100%;
+}
+
+.el-container {
+  height: 100%;
+}
+
+// AI相关样式
+.ai-header {
+  background: var(--el-color-primary);
+  color: white;
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+  }
+}

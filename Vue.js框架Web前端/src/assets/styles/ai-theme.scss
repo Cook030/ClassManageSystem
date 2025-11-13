@@ -1,0 +1,44 @@
+// AI模块专属样式
+.ai-container {
+  padding: 20px;
+  background: #f5f7fa;
+}
+
+.ai-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.1);
+  
+  &.highlight {
+    border: 1px solid var(--el-color-primary);
+  }
+}
+
+.ai-progress {
+  margin: 20px 0;
+  
+  .el-progress-bar__inner {
+    transition: all 0.3s ease;
+  }
+}
+
+.ai-params-panel {
+  padding: 15px;
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.conflict-alert {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+  
+  &.warning {
+    background: var(--el-color-warning-light-9);
+    border: 1px solid var(--el-color-warning);
+  }
+  
+  &.error {
+    background: var(--el-color-danger-light-9);
+    border: 1px solid var(--el-color-danger);
+  }
+}
